@@ -1,0 +1,30 @@
+.sign{
+  color: white;
+  cursor: pointer;
+  -webkit-text-direction:none ;
+  text-decoration: none;
+  outline: none;
+  -webkit-transition: all 200ms ease-in-out;
+  transition: all 200ms ease-in-out;
+  /* background-color: #192B42; */
+}
+.p1{
+  color:rgb(0, 0, 0);
+  cursor: pointer;
+  -webkit-text-direction:none ;
+  text-decoration: none;
+  outline: none;
+  -webkit-transition: all 200ms ease-in-out;
+  transition: all 200ms ease-in-out;
+  background-color:white ;
+  
+}
+.p2{
+  color: black;
+  border-color: white;
+  background-color:white ;
+}
+.back{
+  /* background-color: #c4e5f735; */
+  height: 900px;
+}

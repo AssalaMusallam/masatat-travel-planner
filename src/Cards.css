@@ -1,0 +1,33 @@
+.Grid {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  padding: 4rem;
+  
+}
+.card{
+  color:white;
+
+}
+
+.custom-button{
+  width:100%;
+}
+
+.MuiButton-contained {
+  width:100%;
+  margin: 1rem !important;
+}
+
+.img {
+  width: auto;
+  height: 500px;
+  padding: 10px;
+}
+
+.button {
+    padding: 5rem;
+}

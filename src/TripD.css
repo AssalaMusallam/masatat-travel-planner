@@ -1,0 +1,152 @@
+.App {
+  text-align: center;
+
+ 
+}
+
+.img {
+  height: 400px;
+  width: auto;
+  
+  pointer-events: none;
+  margin-left: 1050px;
+  margin-bottom: 60px;
+  
+}
+
+
+/* @media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+} */
+
+.App-header {
+  background: no-repeat url("./image.jpg"); 
+  background-size: 1800px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: rgb(0, 0, 0);
+  
+}
+.text1{
+  position: absolute;
+  top: 130px;
+  left: 60px;
+  width: 200px;
+  padding: 10px;
+  font-weight: bold;
+  font-size: 35px;
+  inline-size: "100px";
+  color: rgb(0, 0, 0);
+
+}
+
+.text2{
+  position: absolute;
+  top: 220px;
+  left: 120px;
+  float: left;
+  width: 760px;
+  font-size: calc(18px);
+  text-align: left;
+  text-align-last: left;
+  color: rgb(0, 0, 0);
+}
+.text3{
+  width: 200px;
+  padding: 10px;
+  margin-right: 1700px;
+  font-weight: bold;
+  font-size: 35px;
+  margin-top: -40px;
+  padding-right: 70px;
+  position: absolute;
+  top: 470px;
+  left: 65px;
+  color: rgb(0, 0, 0);
+
+  inline-size: "100px";
+  
+}
+   
+.text4{
+  margin-right: 550px;
+  padding:10px;
+  text-align: left;
+  font-size: calc(18px);
+  bottom: 1000px;
+  padding-bottom: 100px;
+  color: rgb(0, 0, 0);
+  /* left: 200px; */
+
+}
+
+.text5{
+  position: absolute;
+  top: 500px;
+  right: 109px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 26px;
+  margin-top: 40px;
+  color: rgb(0, 0, 0);
+}
+.text10{
+  position: absolute;
+  top: 500px;
+  right: 70px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 26px;
+  margin-top: 40px;
+  color: rgb(0, 0, 0);
+}
+.Button{
+  position: absolute;
+  bottom:60px;
+  left:545px ;
+  text-align: center;
+  height: 50px;
+  width: 150px;
+  opacity: 1;
+  color: #fff;
+
+  
+
+}
+.p6{
+  color: rgb(14, 13, 13);
+  border-color: white;
+  
+}
+
+.true{
+  width: 80px;
+  height:80px;
+}
+.p{
+  padding:30px;
+  padding-left: 150px;
+  
+}
+.button{
+  color: #fff;
+  background-color: rgb(24, 42, 75);
+  height: 30px;
+  width: 70px;
+}
+
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
